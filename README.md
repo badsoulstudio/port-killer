@@ -5,6 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/badsoulstudio/port-killer?style=for-the-badge&logo=github)](https://github.com/badsoulstudio/port-killer/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/badsoulstudio/port-killer?style=for-the-badge&logo=github)](https://github.com/badsoulstudio/port-killer/network)
 [![GitHub issues](https://img.shields.io/github/issues/badsoulstudio/port-killer?style=for-the-badge&logo=github)](https://github.com/badsoulstudio/port-killer/issues)
+[![GitHub release](https://img.shields.io/github/v/release/badsoulstudio/port-killer?style=for-the-badge&logo=github)](https://github.com/badsoulstudio/port-killer/releases)
 [![License](https://img.shields.io/github/license/badsoulstudio/port-killer?style=for-the-badge)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-10.14+-blue?style=for-the-badge&logo=apple)](https://www.apple.com/macos)
 [![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Fedora-orange?style=for-the-badge&logo=linux)](https://www.linux.org/)
